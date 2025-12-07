@@ -1,0 +1,43 @@
+============================================================
+EVALUATION SUMMARY
+============================================================
+Total evaluations: 276
+Recipes evaluated: 18
+Sizes evaluated: 4
+Tasks evaluated: 4
+
+Overall average accuracy: 22.22%
+Best single result: 96.50%
+Worst single result: 0.00%
+
+============================================================
+TOP 10 RECIPES (by average accuracy)
+============================================================
+ 1. dolma1_7-no-math-code                    36.88%
+ 2. c4                                       30.28%
+ 3. dclm-baseline-75p-dolma1.7-25p           25.56%
+ 4. dclm-baseline-qc-fw-10p                  24.59%
+ 5. dclm-baseline-qc-10p                     24.59%
+ 6. dclm-baseline-qc-7p-fw3                  22.41%
+ 7. dclm-baseline-50p-dolma1.7-50p           22.16%
+ 8. dclm-baseline-qc-fw-3p                   21.63%
+ 9. dclm-baseline-qc-7p-fw2                  21.44%
+10. dclm-baseline-qc-20p                     21.38%
+
+============================================================
+BEST RECIPE PER SIZE
+============================================================
+10M   : dclm-baseline-qc-fw-10p                  37.25%
+60M   : c4                                       38.12%
+150M  : dclm-baseline-75p-dolma1.7-25p           34.38%
+1B    : dclm-baseline-75p-dolma1.7-25p           31.25%
+
+============================================================
+BEST RECIPE PER TASK
+============================================================
+drop                : dclm-baseline-50p-dolma1.7-50p           2.88%
+gsm8k               : DCLM-baseline                            0.00%
+truthfulqa          : dolma1_7-no-math-code                    90.50%
+winogrande          : DCLM-baseline                            57.00%
+
+============================================================
